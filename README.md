@@ -1,5 +1,6 @@
 # ¡Hola! Soy Aaron Perez 👋
 
+amigo acordate de cerrar la sesion de github /att: anonimo
 ## 🚀 Sobre Mí
 ¡Hola! Soy Aaron, un apasionado de la tecnología y el deporte. Actualmente curso mis estudios en la escuela **Domingo Faustino Sarmiento**, donde me estoy especializando en la rama de **Informática**. Me encanta aprender sobre desarrollo, sistemas y todo lo relacionado con el mundo digital.
 
